@@ -1,0 +1,1 @@
+const Save={key:'sqlQuestAlpha02',load(){const r=localStorage.getItem(this.key);if(!r)return null;try{return JSON.parse(r)}catch(e){return null}},save(s){localStorage.setItem(this.key,JSON.stringify(s))},clear(){localStorage.removeItem(this.key)}};
