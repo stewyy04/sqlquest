@@ -1,1 +1,1 @@
-const Save={key:'sqlQuestAlpha02',load(){const r=localStorage.getItem(this.key);if(!r)return null;try{return JSON.parse(r)}catch(e){return null}},save(s){localStorage.setItem(this.key,JSON.stringify(s))},clear(){localStorage.removeItem(this.key)}};
+const Save={key:"sqlQuestAlpha03",load(){const raw=localStorage.getItem(this.key);if(!raw)return null;try{return JSON.parse(raw)}catch(e){return null}},save(state){localStorage.setItem(this.key,JSON.stringify(state))},clear(){localStorage.removeItem(this.key)}};
